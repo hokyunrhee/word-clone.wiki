@@ -1,6 +1,6 @@
 ## React Testing Library
 
-### pattern을 인지하지 못함
+### [Bug] pattern을 인지하지 못함
 
 input 태그의 pattern 속성이 제대로 동작하지 않는 문제를 확인. pattern을 만족하지 못하는 경우에도 폼을 제출할 수 있음.
 
