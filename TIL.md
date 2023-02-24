@@ -24,4 +24,5 @@ input 태그의 pattern 속성이 제대로 동작하지 않는 문제를 확인
 <button className="visually-hidden" type='submit' disabled={disabled}></button>
 ```
 
-
+### toHaveClass를 사용해도 될까?
+className에 대한 테스트는 깨지기 쉽습니다. 하지만 어떤 상태의 전환을 나타내는 경우 이 방법을 사용하는 것이 유용할 수 있습니다.
