@@ -26,3 +26,29 @@ input 태그의 pattern 속성이 제대로 동작하지 않는 문제를 확인
 
 ### toHaveClass를 사용해도 될까?
 className에 대한 테스트는 깨지기 쉽습니다. 하지만 어떤 상태의 전환을 나타내는 경우 이 방법을 사용하는 것이 유용할 수 있습니다.
+
+## CSS
+
+### flex items을 동일한 크기로 만드는 방법
+
+flex items의 기본 크기를 0으로 만들면 된다.
+
+```html
+<div class="flex-container">
+  <div class="flex-item">item</div>
+  <div class="flex-item">item</div>
+  <div class="flex-item">item</div>
+  <div class="flex-item">item</div>
+</div>
+```
+
+```css
+.flex-container {
+  display: flex;
+}
+
+.flex-item {
+  flex: 1 1 0;
+}
+```
+그 동안 `width: 100%` 등의 다른 방법을 사용했었는데, 더 좋은 방법이 있었다. 참고로 flex의 기본 값은 `0 1 auto`이며 차례대로 grow, shrink, basis이다.
