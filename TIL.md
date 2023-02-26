@@ -52,3 +52,11 @@ flex items의 기본 크기를 0으로 만들면 된다.
 }
 ```
 그 동안 `width: 100%` 등의 다른 방법을 사용했었는데, 더 좋은 방법이 있었다. 참고로 flex의 기본 값은 `0 1 auto`이며 차례대로 grow, shrink, basis이다.
+
+## Javascript
+
+### Array.prototype.every()
+
+빈 배열은 항상 `true`를 반환한다.
+
+[링크](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every#description)
