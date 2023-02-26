@@ -61,6 +61,10 @@ flex items의 기본 크기를 0으로 만들면 된다.
 
 [링크](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every#description)
 
+### Array.prototype.reduce()
+
+초기값이 주어진 경우 빈 배열은 callback 함수를 호출하지 않고 초기값을 반환한다. 초기값이 주어지지 않았다면 error가 발생한다.
+
 ## HTML
 
 ### HTMLElement.dataset
