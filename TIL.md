@@ -60,3 +60,11 @@ flex items의 기본 크기를 0으로 만들면 된다.
 빈 배열은 항상 `true`를 반환한다.
 
 [링크](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every#description)
+
+## HTML
+
+### HTMLElement.dataset
+
+`dataset`은 읽기 전용 속성으로 요소의 사용자 지정 데이터 속성(data-*)에 대한 읽기/쓰기가 가능하다.
+
+까먹고 `HTMLElement.getAttribute()`를 사용하고는 했는데 그럴 필요가 없었다.
