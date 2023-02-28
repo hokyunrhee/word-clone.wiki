@@ -27,6 +27,33 @@ input 태그의 pattern 속성이 제대로 동작하지 않는 문제를 확인
 ### toHaveClass를 사용해도 될까?
 className에 대한 테스트는 깨지기 쉽습니다. 하지만 어떤 상태의 전환을 나타내는 경우 이 방법을 사용하는 것이 유용할 수 있습니다.
 
+### [Mocking ES Modules](https://jestjs.io/docs/manual-mocks#using-with-es-module-imports)
+
+테스트하는 코드가 의존하고 있는 모듈을 모의 모듈로 대체하기 위해서는
+모듈 사용 이전에 모듈을 모의해야 합니다. 그렇기 때문에 Jest는 `jest.mock` 호출을 imports 이전으로 끌어올립니다.
+
+> 대부분의 경우는 test suite 이전에 모듈을 mocking하는 것으로 충분합니다. 만약 test suite 내부에서 `jest.mock`호출하여 모듈을 모의한다면 모듈 import는 반드시 모의 이후이어야 합니다.
+
+예시
+
+```js
+jest.mock("next/router", () => ({
+  useRouter: jest.fn(),
+}))
+
+import { useRouter } from "next/router"
+
+describe("Test suite", () => {
+  it("should", () => {
+    const push = jest.fn()
+
+    // code
+
+    expect(push).toHaveBeenCalledWith("/path")
+  })
+})
+```
+
 ## CSS
 
 ### flex items을 동일한 크기로 만드는 방법
