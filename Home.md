@@ -1,5 +1,3 @@
-# TIL
-
 ## React Testing Library
 
 ### [Bug] pattern을 인지하지 못함
